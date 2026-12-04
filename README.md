@@ -28,7 +28,7 @@ Driven by curiosity and imagination to explore and build.
 ## 🚀 Selected Work
 
 - **[Portfolio]**: [My Portfolio] · [Live demo](link) · [Code](https://github.com/SoftEng-Islam/portfolio)
-- **[openquery.dev]**: [My Blog] · [Live demo]([link](https://softeng-islam.github.io/openquery.dev/)) · [Code](https://github.com/SoftEng-Islam/openquery.dev)
+- **[openquery.dev]**: [My Blog] · [Live demo](https://softeng-islam.github.io/openquery.dev/) · [Code](https://github.com/SoftEng-Islam/openquery.dev)
 - **[Lye.web]**: [Soap Lye Calculator] · [Live demo](https://softeng-islam.github.io/Lye.web/) · [Code](https://github.com/SoftEng-Islam/Lye.web)
 
 🌐 **Portfolio / blog:** https://softeng-islam.github.io/openquery.dev/
