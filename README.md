@@ -3,29 +3,48 @@
 **A Software Engineer from Egypt**  
 Driven by curiosity and imagination to explore and build.
 
-> _"Repositories here will never be complete. They'll keep evolving as long as imagination exists."_
+> *"Repositories here will never be complete. They'll keep evolving as long as imagination exists."*
 
 ---
 
 ## 💫 About Me
 
-- 🔭 Currently working on a variety of projects.
+- 🔭 Currently working on web projects with **Vue/Nuxt**, and open to **freelance work**.
 - 🌱 Learning **Rust** and **Tauri** to deepen my development skills.
 - 💬 Ask me about **Vue, TypeScript, Rust, Node.js**.
 - ⚡ Fun fact: I’m a cat lover!
 
 ---
 
+## 🛠️ What I Can Build For You
+
+- 🌐 **Websites & landing pages** with Vue / Nuxt, Tailwind CSS and TypeScript, including Arabic (RTL) + English sites
+- 🎨 **Design to code**: your Figma file or mockup turned into a responsive site
+- 🐛 **Fixes & improvements** for existing Vue/Nuxt projects
+- ⚙️ **Automation scripts** with Node.js, Bash and Python
+
+---
+
+## 🚀 Selected Work
+
+- **[Project name]**: [one line on what it does] · [Live demo](link) · [Code](link)
+- **[Project name]**: [one line] · [Live demo](link) · [Code](link)
+- **[Project name]**: [one line] · [Live demo](link) · [Code](link)
+
+🌐 **Portfolio / blog:** https://softeng-islam.github.io/openquery.dev/
+
+---
+
 ## 🔧 Tech Stack
 
 **Languages:**  
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)  
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
 
 **Frontend:**  
 ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=flat&logo=vue-dot-js&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Pinia](https://img.shields.io/badge/Pinia-%23FAEBD7.svg?style=flat&logo=pinia&logoColor=%23F5C518) ![Sass](https://img.shields.io/badge/Sass-%23CC6699.svg?style=flat&logo=sass&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
 
 **Backend & Tools:**  
-![Node.js](https://img.shields.io/badge/Node.js-%2343853D.svg?style=flat&logo=node-dot-js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=flat&logo=jest&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=flat&logo=json&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-%235A29E4.svg?style=flat&logo=axios&logoColor=white)  
+![Node.js](https://img.shields.io/badge/Node.js-%2343853D.svg?style=flat&logo=node-dot-js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=flat&logo=jest&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=flat&logo=json&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-%235A29E4.svg?style=flat&logo=axios&logoColor=white)
 
 **Desktop Development:**  
 ![Tauri](https://img.shields.io/badge/Tauri-%23000000.svg?style=flat&logo=tauri&logoColor=white)
@@ -39,7 +58,7 @@ Driven by curiosity and imagination to explore and build.
 
 - [Twitter (X)](https://x.com/SoftEng_Islam)
 - [Telegram](https://t.me/softeng_islam)
-- Email: <softeng.islam@gmail.com>
+- Email: [softeng.islam@gmail.com](mailto:softeng.islam@gmail.com)
 
 ---
 
