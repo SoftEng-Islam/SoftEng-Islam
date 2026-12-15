@@ -3,7 +3,7 @@
 **A Software Engineer from Egypt**  
 Driven by curiosity and imagination to explore and build.
 
-> *"Repositories here will never be complete. They'll keep evolving as long as imagination exists."*
+> *"These repositories are never finished. They keep evolving as long as imagination does."*
 
 ---
 
